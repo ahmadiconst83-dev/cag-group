@@ -145,3 +145,7 @@
 .projpage .hero h1,.projpage .hero .tag2,.projpage .hero .rule{display:none}
 .projpage .hero{padding-bottom:12px}
 .projpage .contacts,.projpage .socials,.projpage .services{display:none}
+
+/* ---- project cover ---- */
+.pcover{margin:14px 0 12px;background:#0b2c55;border-radius:12px;overflow:hidden;box-shadow:0 10px 24px rgba(8,49,101,.10)}
+.pcover img{width:100%;display:block}
